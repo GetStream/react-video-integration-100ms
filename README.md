@@ -1,3 +1,5 @@
+> **This repository is archived and will be deleted.** It is no longer maintained. For a current alternative, see [the React video calling tutorial](https://getstream.io/video/sdk/react/tutorial/video-calling/).
+
 # Stream Chat React with 100ms Video Integration
 
 This repository contains the example code on how to integrate the `100ms` SDK into a chat application built with the [Stream Chat React SDK](https://getstream.io/chat/docs/sdk/react/).
